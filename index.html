@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#0C0F0D" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="The Study" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>The Study — Chess Coach</title>
+    <!-- Tailwind Play CDN: the app uses Tailwind utility classes. For a tiny
+         production bundle you can later swap this for a real Tailwind build,
+         but the CDN keeps setup to zero and works perfectly for home use. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      html, body, #root { height: 100%; margin: 0; background: #0C0F0D; }
+      /* Prevent iOS double-tap zoom / bounce for a more app-like feel */
+      * { -webkit-tap-highlight-color: transparent; }
+      body { overscroll-behavior: none; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
